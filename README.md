@@ -8,6 +8,8 @@ An Excel-based FP&A portfolio case for a fictional 100-room limited-service hote
 
 **Main conclusion:** H1 2026 room revenue was `$98,191.74` below budget and property operating contribution was `$80,526.59` below budget, led by lower occupied room nights. Base RF1 projects FY2026 property operating contribution of `$1,137,547.18`, below the approved budget of `$1,279,795.41`; even the Upside case remains below plan.
 
+**Built with:** Microsoft Excel (formulas only, no macros), working from synthetic source data kept as CSV in `data/`. RF1 is the reforecast built from H1 actuals plus an H2 forecast.
+
 ## Review the case
 
 - [Download the Excel model](model/Palmetto_Stay_FP&A_Model.xlsx)
